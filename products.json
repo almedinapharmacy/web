@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:12:09.788Z",
+  "updated": "2026-12-08T21:31:57.970Z",
   "count": 200,
   "source": "google-merchant-api-v1",
   "items": [
@@ -65,7 +65,7 @@
     },
     {
       "sku": "00051131198104",
-      "title": "ACE Arm Sling One Size 1 Each - 1 Pack",
+      "title": "Ace Arm Sling, One Size - Gray",
       "price": "$8.02",
       "salePrice": null,
       "availability": "in stock",
@@ -161,7 +161,7 @@
     },
     {
       "sku": "00035000498748",
-      "title": "AJAX Ultra Triple Action Liquid Dish Soap, Orange Scent, 90 fl oz",
+      "title": "AJAX Ultra Triple Action Liquid Dish Soap, Orange 90 Fluid Ounce",
       "price": "$12.99",
       "salePrice": null,
       "availability": "in stock",
@@ -209,7 +209,7 @@
     },
     {
       "sku": "00077312004156",
-      "title": "Ampro Pro Styl Protein Styling Gel- Regular 15 oz",
+      "title": "Ampro Pro Styl Protein Styling Gel Regular Hold 15 oz",
       "price": "$3.89",
       "salePrice": null,
       "availability": "in stock",
@@ -328,9 +328,9 @@
       "category": null
     },
     {
-      "sku": "00381372025229",
-      "title": "Band-Aid Clear Waterproof Adhesive Bandages, One Size 20 ct",
-      "price": "$4.91",
+      "sku": "00381371161232",
+      "title": "Band-Aid Brand Small Gauze Pads, 2 Inches By 2 Inches, 10 Count",
+      "price": "$2.31",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
@@ -340,9 +340,9 @@
       "category": null
     },
     {
-      "sku": "00381371161232",
-      "title": "Band-Aid First Aid Small Gauze Pads, 2 in X 2 in, 10 Count (Pack of 6)",
-      "price": "$2.31",
+      "sku": "00381372025229",
+      "title": "Band-Aid Clear Waterproof Adhesive Bandages, One Size 20 ct",
+      "price": "$4.91",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
@@ -533,7 +533,7 @@
     },
     {
       "sku": "00889411431005",
-      "title": "Charco Caps Anti-Gas Formula Dietary Supplement, Capsules - 36 count",
+      "title": "Charcocaps Anti Gas Dietary Supplement Formula 36 Capsules",
       "price": "$6.80",
       "salePrice": null,
       "availability": "in stock",
@@ -869,7 +869,7 @@
     },
     {
       "sku": "00811068019732",
-      "title": "Dr Teal's Epsom Salt Soak 3 Piece Variety Pack Gift Set. New",
+      "title": "Dr Teal's Sleep Foaming Bath with Melatonin & Essential Oils - 34 fl oz",
       "price": "$6.92",
       "salePrice": null,
       "availability": "in stock",
@@ -967,6 +967,18 @@
       "sku": "00300670016241",
       "title": "Ex Lax Maximum Strength Stimulant Laxative Pills - 24 ct",
       "price": "$6.68",
+      "salePrice": null,
+      "availability": "in stock",
+      "link": null,
+      "image": null,
+      "brand": null,
+      "type": null,
+      "category": null
+    },
+    {
+      "sku": "00049000047844",
+      "title": "Fanta Mexican Flavored Soda, Orange (12 fl oz)",
+      "price": "$1.00",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
@@ -1085,7 +1097,7 @@
     },
     {
       "sku": "00027000381427",
-      "title": "Hunt's Tomato Ketchup 14 oz",
+      "title": "Hunt's Ketchup, Tomato (14 oz)",
       "price": "$2.69",
       "salePrice": null,
       "availability": "in stock",
@@ -1145,7 +1157,7 @@
     },
     {
       "sku": "00011509043207",
-      "title": "Just For Men Hair Color Kit Easy Comb-In A-60 Jet Black | Save Mart",
+      "title": "Just For Men Hair Easy Comb-In Color, A-60 Jet Black",
       "price": "$9.86",
       "salePrice": null,
       "availability": "in stock",
@@ -1193,7 +1205,7 @@
     },
     {
       "sku": "00096295130133",
-      "title": "Leader Max Strength Cold & Flu Liquid, 8oz",
+      "title": "Leader Health Care Nighttime Cold & Flu 8oz",
       "price": "$6.99",
       "salePrice": null,
       "availability": "in stock",
@@ -1217,7 +1229,7 @@
     },
     {
       "sku": "00096295138313",
-      "title": "Leader Nicotine Transdermal System Patch 21 Mg - 14 Ea",
+      "title": "Leader Stop Smoking Aid, 21 mg, Patch, Step 1, Clear",
       "price": "$29.99",
       "salePrice": null,
       "availability": "in stock",
@@ -1253,7 +1265,7 @@
     },
     {
       "sku": "00031254742835",
-      "title": "Listerine Freshburst Antiseptic Mouthwash (1 L)",
+      "title": "Listerine Mouthwash Antiseptic Fresh Burst - 1 Liter - 33.8 fl oz",
       "price": "$9.99",
       "salePrice": null,
       "availability": "in stock",
@@ -1265,7 +1277,7 @@
     },
     {
       "sku": "00312547428347",
-      "title": "Listerine Zero Alcohol Mild Mouthwash, Cool Mint (50.7 fl oz)",
+      "title": "Listerine Zero Alcohol-Free Mouthwash, Cool Mint - 1.5 L bottle",
       "price": "$12.62",
       "salePrice": null,
       "availability": "in stock",
@@ -1327,18 +1339,6 @@
       "sku": "00818286010190",
       "title": "Md Ribbed Cushion Over the Calf Compression White Socks Medium - 1 Pr",
       "price": "$6.99",
-      "salePrice": null,
-      "availability": "in stock",
-      "link": null,
-      "image": null,
-      "brand": null,
-      "type": null,
-      "category": null
-    },
-    {
-      "sku": "00049000047844",
-      "title": "Mexican Fanta - Orange",
-      "price": "$1.00",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
@@ -1817,7 +1817,7 @@
     },
     {
       "sku": "00305211793049",
-      "title": "Pond's Dry Skin Cream The Caring Classic 10.1 oz",
+      "title": "Ponds Dry Skin Cream Facial Moisturizer 10.1 Ounce Jar (Pack of 2)",
       "price": "$10.25",
       "salePrice": null,
       "availability": "in stock",
@@ -2333,7 +2333,7 @@
     },
     {
       "sku": "08935330210886",
-      "title": "VINUT No Pulp Soursop Juice, 16.57 fl oz",
+      "title": "Vinut Pineapple Coconut Milk Drink with Nata de Coco | 12 Pack",
       "price": "$1.99",
       "salePrice": null,
       "availability": "in stock",
