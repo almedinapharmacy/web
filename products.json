@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:17:24.723Z",
+  "updated": "2026-12-15T06:58:05.942Z",
   "count": 200,
   "source": "google-merchant-api-v1",
   "items": [
@@ -509,7 +509,7 @@
     },
     {
       "sku": "03606000537644",
-      "title": "CeraVe Healing Ointment - 12.0 oz",
+      "title": "CeraVe Protects & Soothes Cracked Skin Healing Ointment (12 oz)",
       "price": "$19.58",
       "salePrice": null,
       "availability": "in stock",
@@ -593,7 +593,7 @@
     },
     {
       "sku": "00044600031910",
-      "title": "Clorox Disposable Toilet Wand Cleaning Kit Caddy/Refills",
+      "title": "Clorox ToiletWand System",
       "price": "$18.71",
       "salePrice": null,
       "availability": "in stock",
@@ -605,7 +605,7 @@
     },
     {
       "sku": "00036761811128",
-      "title": "Colace Stool Softener Clear Soft Gels 50 mg (28 ct)",
+      "title": "Colace Docusate Sodium Clear Stool Softener 50 mg - 28 Clear Soft Gels",
       "price": "$10.25",
       "salePrice": null,
       "availability": "in stock",
@@ -857,7 +857,7 @@
     },
     {
       "sku": "07500435255967",
-      "title": "Downy Intense Pureza Fabric Softener - 730 ml",
+      "title": "Downy Intense Pureza Fabric Softener - 730 Milliliters - Market Fresh of Middletown - Delivered by Mercato",
       "price": "$4.99",
       "salePrice": null,
       "availability": "in stock",
@@ -1817,7 +1817,7 @@
     },
     {
       "sku": "00305211793049",
-      "title": "Pond's Dry Skin Cream The Caring Classic 10.1 oz",
+      "title": "Ponds Dry Skin Cream Facial Moisturizer 10.1 Ounce Jar (Pack of 2)",
       "price": "$10.25",
       "salePrice": null,
       "availability": "in stock",
@@ -2333,7 +2333,7 @@
     },
     {
       "sku": "08935330210886",
-      "title": "Vinut Pineapple Coconut Milk Drink with Nata de Coco | 12 Pack",
+      "title": "VINUT 100% Fruit Juice Soursop 490 ml",
       "price": "$1.99",
       "salePrice": null,
       "availability": "in stock",
