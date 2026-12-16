@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:58:05.942Z",
+  "updated": "2026-12-16T04:30:13.154Z",
   "count": 200,
   "source": "google-merchant-api-v1",
   "items": [
@@ -209,7 +209,7 @@
     },
     {
       "sku": "00077312004156",
-      "title": "Ampro Pro Styl Protein Styling Gel Regular Hold 15 oz",
+      "title": "Ampro Pro Styl Protein Styling Gel- Regular 15 oz",
       "price": "$3.89",
       "salePrice": null,
       "availability": "in stock",
@@ -509,7 +509,7 @@
     },
     {
       "sku": "03606000537644",
-      "title": "CeraVe Protects & Soothes Cracked Skin Healing Ointment (12 oz)",
+      "title": "CeraVe Healing Ointment - 12.0 oz",
       "price": "$19.58",
       "salePrice": null,
       "availability": "in stock",
@@ -533,7 +533,7 @@
     },
     {
       "sku": "00889411431005",
-      "title": "Charco Caps Anti-Gas Formula Dietary Supplement, Capsules - 36 count",
+      "title": "Charcocaps Anti Gas Dietary Supplement Formula 36 Capsules",
       "price": "$6.80",
       "salePrice": null,
       "availability": "in stock",
@@ -725,7 +725,7 @@
     },
     {
       "sku": "00073390055035",
-      "title": "Dentyne Ice Peppermint Gum",
+      "title": "Dentyne Ice Peppermint Sugar Free Gum- 16 Pieces",
       "price": "$2.00",
       "salePrice": null,
       "availability": "in stock",
@@ -1145,7 +1145,7 @@
     },
     {
       "sku": "00011509043207",
-      "title": "Just For Men Hair Color Kit Easy Comb-In A-60 Jet Black | Save Mart",
+      "title": "Just For Men Easy Comb-In Color, Jet Black A-60",
       "price": "$9.86",
       "salePrice": null,
       "availability": "in stock",
@@ -1565,7 +1565,7 @@
     },
     {
       "sku": "00007214002219",
-      "title": "Nivea Oil Infused Lotion Cherry Blossom & Jojoba Oil 16.9 oz Bottle",
+      "title": "NIVEA Oil Infused Lotion Cherry Blossom & Jojoba Oil 16.9 oz Bottle",
       "price": "$8.89",
       "salePrice": null,
       "availability": "in stock",
@@ -1817,7 +1817,7 @@
     },
     {
       "sku": "00305211793049",
-      "title": "Ponds Dry Skin Cream Facial Moisturizer 10.1 Ounce Jar (Pack of 2)",
+      "title": "Ponds Dry Skin Cream 10.1oz Jar (Paquete de 2), 286.2 g (Pack of 2)",
       "price": "$10.25",
       "salePrice": null,
       "availability": "in stock",
@@ -1865,7 +1865,7 @@
     },
     {
       "sku": "00036000513530",
-      "title": "Pull-Ups Girls' Potty Training Pants - 3T-4T 20 ct",
+      "title": "Pull-ups Girls' Potty Training Pants with Learning Layer, 6t-7t, 72 Count",
       "price": "$16.59",
       "salePrice": null,
       "availability": "in stock",
@@ -1997,7 +1997,7 @@
     },
     {
       "sku": "00036602030602",
-      "title": "Ricola Max Throat Care Honey Lemon-34 Count-6/Box-6/Case",
+      "title": "Ricola Honey Lemon Max Throat Care Drops",
       "price": "$6.90",
       "salePrice": null,
       "availability": "in stock",
@@ -2272,6 +2272,18 @@
       "category": null
     },
     {
+      "sku": "08935330210886",
+      "title": "USDA Organic Soursop Guanabana Juice | VINUT",
+      "price": "$1.99",
+      "salePrice": null,
+      "availability": "in stock",
+      "link": null,
+      "image": null,
+      "brand": null,
+      "type": null,
+      "category": null
+    },
+    {
       "sku": "00011509003676",
       "title": "Vagisil Anti-Itch Creme, Regular Strength 1 oz",
       "price": "$4.99",
@@ -2323,18 +2335,6 @@
       "sku": "00323900039704",
       "title": "Vicks VapoCOOL Severe Medicated Drops 18 ct",
       "price": "$3.35",
-      "salePrice": null,
-      "availability": "in stock",
-      "link": null,
-      "image": null,
-      "brand": null,
-      "type": null,
-      "category": null
-    },
-    {
-      "sku": "08935330210886",
-      "title": "VINUT 100% Fruit Juice Soursop 490 ml",
-      "price": "$1.99",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
