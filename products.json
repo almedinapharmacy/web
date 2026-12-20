@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:07:51.138Z",
+  "updated": "2026-12-20T15:25:17.425Z",
   "count": 200,
   "source": "google-merchant-api-v1",
   "items": [
@@ -161,7 +161,7 @@
     },
     {
       "sku": "00035000498748",
-      "title": "AJAX Ultra Triple Action Liquid Dish Soap, Orange 90 Fluid Ounce",
+      "title": "AJAX Ultra Liquid Dish Soap Orange Scent, Triple Action, 90 fl oz Bottle",
       "price": "$12.99",
       "salePrice": null,
       "availability": "in stock",
@@ -233,7 +233,7 @@
     },
     {
       "sku": "00072140019457",
-      "title": "Aquaphor Healing Ointment Advanced Therapy Skin Protectant - 7 oz",
+      "title": "Aquaphor Healing Ointment (7 oz)",
       "price": "$18.33",
       "salePrice": null,
       "availability": "in stock",
@@ -533,7 +533,7 @@
     },
     {
       "sku": "00889411431005",
-      "title": "Charcocaps Anti Gas Dietary Supplement Formula 36 Capsules",
+      "title": "Charco Caps Anti-Gas Formula Dietary Supplement, Capsules - 36 count",
       "price": "$6.80",
       "salePrice": null,
       "availability": "in stock",
@@ -581,7 +581,7 @@
     },
     {
       "sku": "00044600001043",
-      "title": "Clorox bleach, original - 1 gal",
+      "title": "Clorox Bleach (3.78 L)",
       "price": "$10.99",
       "salePrice": null,
       "availability": "in stock",
@@ -593,7 +593,7 @@
     },
     {
       "sku": "00044600031910",
-      "title": "Clorox ToiletWand System",
+      "title": "Clorox Disposable Toilet Wand Cleaning Kit Caddy/Refills",
       "price": "$18.71",
       "salePrice": null,
       "availability": "in stock",
@@ -797,7 +797,7 @@
     },
     {
       "sku": "00011111051249",
-      "title": "Dove Men+Care Body and Face Wash Hydrating Clean Comfort - 18 fl oz",
+      "title": "Dove Men+Care Clean Comfort Body + Face Wash, 18 fl oz",
       "price": "$7.82",
       "salePrice": null,
       "availability": "in stock",
@@ -857,7 +857,7 @@
     },
     {
       "sku": "07500435255967",
-      "title": "Downy Intense Pureza Fabric Softener - 730 ml",
+      "title": "Downy Intense Pureza Fabric Softener - 730 Milliliters - Market Fresh of Middletown - Delivered by Mercato",
       "price": "$4.99",
       "salePrice": null,
       "availability": "in stock",
@@ -976,18 +976,6 @@
       "category": null
     },
     {
-      "sku": "00049000047844",
-      "title": "Fanta Mexican Flavored Soda, Orange (12 fl oz)",
-      "price": "$1.00",
-      "salePrice": null,
-      "availability": "in stock",
-      "link": null,
-      "image": null,
-      "brand": null,
-      "type": null,
-      "category": null
-    },
-    {
       "sku": "00011313021705",
       "title": "Fantasia Shea Butter Sheen Spray 14 oz",
       "price": "$3.99",
@@ -1025,7 +1013,7 @@
     },
     {
       "sku": "00025500304311",
-      "title": "Folgers Half Caff Medium Roast Ground Coffee 9.6 oz",
+      "title": "Folgers Coffee, Ground, Medium, Half Caff 9.6 oz",
       "price": "$5.99",
       "salePrice": null,
       "availability": "in stock",
@@ -1348,6 +1336,18 @@
       "category": null
     },
     {
+      "sku": "00049000047844",
+      "title": "Mexican Fanta - Orange",
+      "price": "$1.00",
+      "salePrice": null,
+      "availability": "in stock",
+      "link": null,
+      "image": null,
+      "brand": null,
+      "type": null,
+      "category": null
+    },
+    {
       "sku": "00850018711753",
       "title": "Mike's Amazing 5% Acidity Distilled White Vinegar (32 fl oz) | GIANT",
       "price": "$1.99",
@@ -1423,6 +1423,18 @@
       "sku": "00074676655178",
       "title": "Mueller Hybrid Ankle Support",
       "price": "$12.19",
+      "salePrice": null,
+      "availability": "in stock",
+      "link": null,
+      "image": null,
+      "brand": null,
+      "type": null,
+      "category": null
+    },
+    {
+      "sku": "00301490039045",
+      "title": "Multi-Symptom Pepto Bismol Liquid for Nausea, Heartburn, Indigestion, Upset Stomach, and Diarrhea Relief, Original Flavor 4 oz",
+      "price": "$5.29",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
@@ -1553,7 +1565,7 @@
     },
     {
       "sku": "00007214002219",
-      "title": "Nivea Oil Infused Lotion Cherry Blossom & Jojoba Oil 16.9 oz Bottle",
+      "title": "Nivea Oil Infused Cherry Blossom & Jojoba Oil Lotion",
       "price": "$8.89",
       "salePrice": null,
       "availability": "in stock",
@@ -1651,18 +1663,6 @@
       "sku": "00001204400085",
       "title": "Old Spice Pure Sport High Endurance Deodorant (.5oz)",
       "price": "$2.15",
-      "salePrice": null,
-      "availability": "in stock",
-      "link": null,
-      "image": null,
-      "brand": null,
-      "type": null,
-      "category": null
-    },
-    {
-      "sku": "00858158005015",
-      "title": "Olly Women's Multivitamin Gummies, Blissful Berry - 90 count",
-      "price": "$14.57",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
@@ -1780,18 +1780,6 @@
       "category": null
     },
     {
-      "sku": "00301490039045",
-      "title": "Pepto-Bismol Upset Stomach Reliever Liquid, Original (4 fl oz)",
-      "price": "$5.29",
-      "salePrice": null,
-      "availability": "in stock",
-      "link": null,
-      "image": null,
-      "brand": null,
-      "type": null,
-      "category": null
-    },
-    {
       "sku": "00301320002119",
       "title": "Phazyme Anti-Gas Softgels Maximum Strength - 12 Gels",
       "price": "$4.55",
@@ -1817,7 +1805,7 @@
     },
     {
       "sku": "00305211793049",
-      "title": "Ponds Dry Skin Cream Facial Moisturizer 10.1 Ounce Jar (Pack of 2)",
+      "title": "Ponds Dry Skin Cream 10.1oz Jar (Paquete de 2), 286.2 g (Pack of 2)",
       "price": "$10.25",
       "salePrice": null,
       "availability": "in stock",
@@ -1865,7 +1853,7 @@
     },
     {
       "sku": "00036000513530",
-      "title": "Pull-Ups Girls' Potty Training Pants - 3T-4T 20 ct",
+      "title": "Pull-ups Girls' Potty Training Pants with Learning Layer, 6t-7t, 72 Count",
       "price": "$16.59",
       "salePrice": null,
       "availability": "in stock",
@@ -2129,7 +2117,7 @@
     },
     {
       "sku": "00087300700052",
-      "title": "Simple Eye And Skin Care, Facial Wipes, 25-pack",
+      "title": "Simple Kind To Skin Cleansing Wipes, 7x6.5 in (8 oz, 25 ct)",
       "price": "$6.00",
       "salePrice": null,
       "availability": "in stock",
@@ -2383,6 +2371,18 @@
       "sku": "00035046003265",
       "title": "Windmill Magnesium Drink Mix 5.64 fl oz",
       "price": "$12.79",
+      "salePrice": null,
+      "availability": "in stock",
+      "link": null,
+      "image": null,
+      "brand": null,
+      "type": null,
+      "category": null
+    },
+    {
+      "sku": "00858158005015",
+      "title": "Women'S Multivitamin Gummy, Vitamins A, D, C, E Chewable Vitamin, Berry Flavor",
+      "price": "$14.57",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
