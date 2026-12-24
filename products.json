@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:50:20.479Z",
+  "updated": "2026-12-24T16:47:50.201Z",
   "count": 200,
   "source": "google-merchant-api-v1",
   "items": [
@@ -77,7 +77,7 @@
     },
     {
       "sku": "00041167097809",
-      "title": "ACT Mouthwash, Anticavity Fluoride, Mint Burst - 18 fl oz",
+      "title": "ACT Anticavity Fluoride Mint Burst Mouthwash, 18 fl oz",
       "price": "$5.63",
       "salePrice": null,
       "availability": "in stock",
@@ -161,7 +161,7 @@
     },
     {
       "sku": "00035000498748",
-      "title": "AJAX Ultra Liquid Dish Soap Orange Scent, Triple Action, 90 fl oz Bottle",
+      "title": "AJAX Ultra Triple Action Liquid Dish Soap, Orange 90 Fluid Ounce",
       "price": "$12.99",
       "salePrice": null,
       "availability": "in stock",
@@ -809,7 +809,7 @@
     },
     {
       "sku": "08717163676912",
-      "title": "Dove Nourishing Care Shower Gel With Argan Oil (13.5 Ounces)",
+      "title": "Dove Nourishing Shower Moisturiser and Oil 400 ml, 400 ml (Pack of 1)",
       "price": "$3.49",
       "salePrice": null,
       "availability": "in stock",
@@ -857,7 +857,7 @@
     },
     {
       "sku": "07500435255967",
-      "title": "Downy Intense Pureza Fabric Softener - 730 ml",
+      "title": "Downy Intense Pureza Fabric Softener - 730 Milliliters - Market Fresh of Middletown - Delivered by Mercato",
       "price": "$4.99",
       "salePrice": null,
       "availability": "in stock",
@@ -977,7 +977,7 @@
     },
     {
       "sku": "00049000047844",
-      "title": "Fanta Mexican Flavored Soda, Orange (12 fl oz)",
+      "title": "Fanta Orange (Mexico)",
       "price": "$1.00",
       "salePrice": null,
       "availability": "in stock",
@@ -1073,7 +1073,7 @@
     },
     {
       "sku": "00072320700823",
-      "title": "Hello Panda - Strawberry Cookies, 2.2 Oz.",
+      "title": "Hello Panda Strawberry 2.2oz",
       "price": "$1.50",
       "salePrice": null,
       "availability": "in stock",
@@ -1169,7 +1169,7 @@
     },
     {
       "sku": "00011509043207",
-      "title": "Just For Men Hair Color Kit Easy Comb-In A-60 Jet Black | Save Mart",
+      "title": "Just For Men Easy Comb-In Color, Jet Black A-60",
       "price": "$9.86",
       "salePrice": null,
       "availability": "in stock",
@@ -1337,7 +1337,7 @@
     },
     {
       "sku": "00899874002278",
-      "title": "Maty's Organic Nighttime Cough Syrup - 6 fl oz",
+      "title": "Maty's - Organic Nighttime Cough Syrup - 6 fl Oz.",
       "price": "$12.66",
       "salePrice": null,
       "availability": "in stock",
@@ -1385,7 +1385,7 @@
     },
     {
       "sku": "00074527300066",
-      "title": "Mistolin All Purpose Cleaner Lilac 28 fl oz",
+      "title": "Mistolin Lilac All Purpose cleaner, 28 fl oz",
       "price": "$2.99",
       "salePrice": null,
       "availability": "in stock",
@@ -1481,7 +1481,7 @@
     },
     {
       "sku": "00003160402509",
-      "title": "Nature Made Vitamin C Softgels 500 mg (60 ct) | Giant",
+      "title": "Nature Made Vitamin C 500 mg Dietary Supplement Softgels 60 Count Bottle",
       "price": "$10.88",
       "salePrice": null,
       "availability": "in stock",
@@ -1661,7 +1661,7 @@
     },
     {
       "sku": "00001204400085",
-      "title": "Old Spice Pure Sport High Endurance Deodorant (.5oz)",
+      "title": "Old Spice Pure Sport Anti-Perspirant & Deodorant (0.5 oz)",
       "price": "$2.15",
       "salePrice": null,
       "availability": "in stock",
@@ -1853,7 +1853,7 @@
     },
     {
       "sku": "00036000513530",
-      "title": "Pull-ups Girls' Potty Training Pants with Learning Layer, 6t-7t, 72 Count",
+      "title": "Pull-Ups Girls' Potty Training Pants - 3T-4T 20 ct",
       "price": "$16.59",
       "salePrice": null,
       "availability": "in stock",
@@ -1985,7 +1985,7 @@
     },
     {
       "sku": "00036602030602",
-      "title": "Ricola Honey Lemon Max Throat Care Drops",
+      "title": "Ricola Max Throat Care Honey Lemon-34 Count-6/Box-6/Case",
       "price": "$6.90",
       "salePrice": null,
       "availability": "in stock",
@@ -2105,7 +2105,7 @@
     },
     {
       "sku": "00087300700052",
-      "title": "Simple Kind To Skin Cleansing Wipes, 7x6.5 in (8 oz, 25 ct)",
+      "title": "Simple Eye And Skin Care, Facial Wipes, 25-pack",
       "price": "$6.00",
       "salePrice": null,
       "availability": "in stock",
@@ -2345,7 +2345,7 @@
     },
     {
       "sku": "00822514282259",
-      "title": "Wellmade Mango Juice Drink",
+      "title": "Wellmade Mango Juice Drink 1 Ltr",
       "price": "$2.99",
       "salePrice": null,
       "availability": "in stock",
