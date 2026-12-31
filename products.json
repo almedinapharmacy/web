@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:13:54.476Z",
+  "updated": "2026-12-31T17:28:11.791Z",
   "count": 200,
   "source": "google-merchant-api-v1",
   "items": [
@@ -17,7 +17,7 @@
     },
     {
       "sku": "00740985280065",
-      "title": "21st Century Traditional Fenugreek, 610 Mg, 100 Vegetarian Capsules",
+      "title": "21st Century Fenugreek 610 mg - 100 Capsules",
       "price": "$7.69",
       "salePrice": null,
       "availability": "in stock",
@@ -304,6 +304,18 @@
       "category": null
     },
     {
+      "sku": "00381371161232",
+      "title": "Band-Aid Brand Small Gauze Pads, 2 Inches By 2 Inches, 10 Count",
+      "price": "$2.31",
+      "salePrice": null,
+      "availability": "in stock",
+      "link": null,
+      "image": null,
+      "brand": null,
+      "type": null,
+      "category": null
+    },
+    {
       "sku": "00038137004424",
       "title": "Band-Aid Brand Tough Strips Adhesive Wound Bandage, Extra Large, 10 ct",
       "price": "$4.84",
@@ -319,18 +331,6 @@
       "sku": "00381372025229",
       "title": "Band-Aid Clear Waterproof Adhesive Bandages, One Size 20 ct",
       "price": "$4.91",
-      "salePrice": null,
-      "availability": "in stock",
-      "link": null,
-      "image": null,
-      "brand": null,
-      "type": null,
-      "category": null
-    },
-    {
-      "sku": "00381371161232",
-      "title": "Band-Aid First Aid Small Gauze Pads, 2 in X 2 in, 10 Count (Pack of 6)",
-      "price": "$2.31",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
@@ -569,7 +569,7 @@
     },
     {
       "sku": "00044600031910",
-      "title": "Clorox Disposable Toilet Wand Cleaning Kit Caddy/Refills",
+      "title": "Clorox ToiletWand System",
       "price": "$18.71",
       "salePrice": null,
       "availability": "in stock",
@@ -1552,6 +1552,18 @@
       "category": null
     },
     {
+      "sku": "08690632708874",
+      "title": "Nestle Crunch Patt 27g",
+      "price": "$1.75",
+      "salePrice": null,
+      "availability": "in stock",
+      "link": null,
+      "image": null,
+      "brand": null,
+      "type": null,
+      "category": null
+    },
+    {
       "sku": "00041348008631",
       "title": "Nickelodeon Baby Shark 2-in-1 Shampoo Ocean Berry Bliss 10 oz, Pink",
       "price": "$1.50",
@@ -1663,18 +1675,6 @@
       "sku": "00001204400085",
       "title": "Old Spice Pure Sport Anti-Perspirant & Deodorant (0.5 oz)",
       "price": "$2.15",
-      "salePrice": null,
-      "availability": "in stock",
-      "link": null,
-      "image": null,
-      "brand": null,
-      "type": null,
-      "category": null
-    },
-    {
-      "sku": "00858158005015",
-      "title": "Olly Women's Multivitamin Gummies, Blissful Berry - 90 count",
-      "price": "$14.57",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
@@ -1877,7 +1877,7 @@
     },
     {
       "sku": "00731509778571",
-      "title": "Red By Kiss Power Wave Velvet Luxe Durag Blue",
+      "title": "Red by Kiss Power Wave Velvet Luxe Durag Blue",
       "price": "$7.39",
       "salePrice": null,
       "availability": "in stock",
@@ -1915,18 +1915,6 @@
       "sku": "00300233782101",
       "title": "Refresh Relieva PF Xtra Lubricant Eye Drops, 0.33 fl oz",
       "price": "$20.00",
-      "salePrice": null,
-      "availability": "in stock",
-      "link": null,
-      "image": null,
-      "brand": null,
-      "type": null,
-      "category": null
-    },
-    {
-      "sku": "08690632708874",
-      "title": "Regular",
-      "price": "$1.75",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
@@ -1997,7 +1985,7 @@
     },
     {
       "sku": "00036602030602",
-      "title": "Ricola Max Throat Care Honey Lemon-34 Count-6/Box-6/Case",
+      "title": "Ricola Honey Lemon Max Throat Care Drops",
       "price": "$6.90",
       "salePrice": null,
       "availability": "in stock",
@@ -2383,6 +2371,18 @@
       "sku": "00035046003265",
       "title": "Windmill Magnesium Drink Mix 5.64 fl oz",
       "price": "$12.79",
+      "salePrice": null,
+      "availability": "in stock",
+      "link": null,
+      "image": null,
+      "brand": null,
+      "type": null,
+      "category": null
+    },
+    {
+      "sku": "00858158005015",
+      "title": "Women'S Multivitamin Gummy, Vitamins A, D, C, E Chewable Vitamin, Berry Flavor",
+      "price": "$14.57",
       "salePrice": null,
       "availability": "in stock",
       "link": null,
